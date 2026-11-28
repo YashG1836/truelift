@@ -9,7 +9,7 @@
     "test:offline": "playwright test --project=offline-file --project=offline-http"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.1"
   }
 }
